@@ -8,14 +8,14 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 ![Bottom Frame Mechanism](Frame%20of%20the%20Umbrella.JPG)
 
 ## Key Measurements
-| Component | Key Dimension (mm) | Notes |
-| :--- | :--- | :--- |
-| Shaft Outer Diameter | 10 | Multi-section telescopic tube |
-| Top Notch OD / ID | OD: 20 / ID: 10 | Holds 6 main ribs (ID matches shaft OD) |
-| Runner (Slider) Height | 20 | Slides along the shaft |
-| Stretcher Length | 120 | Overall length of the stretcher |
-| Upper Rib (Main Rib) Length | 65 | Top notch pin center to folding joint rivet center |
-| Outer Rib (Tip Rib) Length | 130 | Outer joint rivet center to canopy tip |
+| Component | Length / Height (mm) | Width / OD (mm) | Thickness / ID (mm) | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| Shaft | TBD | OD: 10 | — | Multi-section telescopic tube |
+| Top Notch | H: TBD | OD: 20 | ID: 10 | Holds 6 main ribs |
+| Runner (Slider) | H: 20 | OD: TBD | ID: 10 | Slides along the shaft |
+| Stretcher | L: 120 | W: TBD | H: TBD | Overall length; simplified bar |
+| Upper Rib (Main Rib) | L: 65 | W: TBD | H: TBD | Top notch pin to folding joint |
+| Outer Rib (Tip Rib) | L: 130 | W: TBD (or Ø) | H: TBD | Outer joint to canopy tip |
 
 ## CAD Modeling & Simulation
 * **Software**: Fusion / SolidWorks / Onshape *(keep the one you use)*
