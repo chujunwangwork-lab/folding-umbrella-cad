@@ -11,8 +11,8 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 | Component | Length / Height (mm) | Width / OD (mm) | Thickness / ID (mm) | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Shaft | TBD | OD: 10 | — | Multi-section telescopic tube |
-| Top Notch | H: TBD | OD: 20 | ID: 10 | Holds 6 main ribs |
-| Runner (Slider) | H: 20 | OD: TBD | ID: 10 | Slides along the shaft |
+| Top Notch | H: 7 | OD: 15 | — | Holds 6 main ribs |
+| Runner (Slider) | H: 25 | OD: 16 | ID: 12 | Slides along the shaft |
 | Stretcher | L: 120 | W: TBD | H: TBD | Overall length; simplified bar |
 | Upper Rib (Main Rib) | L: 65 | W: TBD | H: TBD | Top notch pin to folding joint |
 | Outer Rib (Tip Rib) | L: 130 | W: TBD (or Ø) | H: TBD | Outer joint to canopy tip |
