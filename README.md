@@ -13,7 +13,7 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 | Shaft Outer Diameter | 10 | Multi-section telescopic tube |
 | Top Notch OD / ID | OD: 20 / ID: 10 | Holds 6 main ribs (ID matches shaft OD) |
 | Runner (Slider) Height | 20 | Slides along the shaft |
-| Stretcher Hole-to-Hole Length | 120 | Measured from rivet center to center |
+| Stretcher Length | 120 | Overall length of the stretcher |
 | Upper Rib (Main Rib) Length | 65 | Top notch pin center to folding joint rivet center |
 | Outer Rib (Tip Rib) Length | 130 | Outer joint rivet center to canopy tip |
 
