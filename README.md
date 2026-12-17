@@ -14,6 +14,8 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 | Top Notch OD / ID | TBD | Holds 6 main ribs |
 | Runner (Slider) Height | TBD | Slides along the shaft |
 | Stretcher Hole-to-Hole Length | TBD | Measured from rivet center to center |
+| Upper Rib (Main Rib) Length | TBD | Top notch pin center to folding joint rivet center |
+| Outer Rib (Tip Rib) Length | TBD | Outer joint rivet center to canopy tip (plus cross-section width/thickness) |
 
 ## CAD Modeling & Simulation
 * **Software**: Fusion / SolidWorks / Onshape *(keep the one you use)*
