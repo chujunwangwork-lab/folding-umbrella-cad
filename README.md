@@ -27,7 +27,10 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
   * Interactive 3D web preview — [`folding umbrella-1.stl`](./folding%20umbrella-1.stl) *(rotate & zoom directly in GitHub)*
 
 ### Kinematic Motion Study
-![Folding Umbrella Motion](./Frame%20Moving.gif)
+<p align="center">
+  <img src="folding%20umbrella%20frame%20(full-open).png" width="48%" alt="Full-Open CAD Frame" />
+  <img src="Frame%20Moving.gif" width="48%" alt="Folding Umbrella Motion" />
+</p>
 
 ## Challenges & Solutions
 * **Challenge 1**: Linkage joints are riveted together and cannot be disassembled without damaging the umbrella.
