@@ -18,9 +18,12 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 | Outer Rib (Tip Rib) | 130 | 5 | 5 | — | — | Outer joint to canopy tip |
 
 ## CAD Modeling & Simulation
-* **Software**: Fusion / SolidWorks / Onshape *(keep the one you use)*
-* **Workflow**: Modeled one complete rib-and-linkage sub-assembly first, verified the sliding motion, then applied a 6-instance circular pattern around the central shaft.
-* **Files**: Raw CAD files and universal `.step` exports *(to be uploaded)*.
+* **Software**: Autodesk Fusion 360
+* **Workflow**: Modeled one complete rib-and-linkage sub-assembly first, verified the sliding motion with `Slider` and `Revolute` joints, then applied a 6-instance circular pattern around the central shaft.
+* **Files**: Universal 3D assembly export — [`folding umbrella frame.step`](./folding%20umbrella%20frame.step)
+
+### Kinematic Motion Study
+![Folding Umbrella Motion](./Frame%20Moving.gif)
 
 ## Challenges & Solutions
 * **Challenge 1**: Linkage joints are riveted together and cannot be disassembled without damaging the umbrella.
@@ -29,7 +32,7 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
   * **Solution**: Treated as manufacturing tolerances and rounded to nominal design values (e.g., `20 mm`).
 
 ## Next Steps
-- [ ] Complete caliper measurements for all critical dimensions
-- [ ] Build 3D parts and assembly in CAD
-- [ ] Verify open/close kinematics and run interference detection
-- [ ] Add exploded view and motion GIF/video
+- [x] Complete caliper measurements for all critical dimensions
+- [x] Build 3D parts and assembly in CAD
+- [x] Verify open/close kinematics and run interference detection
+- [x] Add motion GIF/video
