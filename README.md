@@ -28,7 +28,7 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 
 ### Kinematic Motion Study
 <p align="center">
-  <img src="folding%20umbrella%20frame%20(full-open).png" width="48%" alt="Full-Open CAD Frame" />
+  <img src="Screenshot%202026-12-22%20at%2000.12.40.png" width="48%" alt="Full-Open CAD Frame" />
   <img src="Frame%20Moving.gif" width="48%" alt="Folding Umbrella Motion" />
 </p>
 
