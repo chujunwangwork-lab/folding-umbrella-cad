@@ -8,14 +8,14 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 ![Bottom Frame Mechanism](Frame%20of%20the%20Umbrella.JPG)
 
 ## Key Measurements
-| Component | Length (mm) | Width / OD (mm) | Height / ID (mm) | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| Shaft | L: 150 | OD: 10.5 | — | Multi-section telescopic tube |
-| Top Notch | L: 7 | OD: 15 | — | Holds 6 main ribs |
-| Runner (Slider) | L: 25 | OD: 16 | ID: 11.5 | Slides along the shaft |
-| Stretcher | L: 120 | W: 2.5 | H: 2.5 | Overall length; simplified bar |
-| Upper Rib (Main Rib) | L: 65 | W: 4 | H: 5 | Top notch pin to folding joint |
-| Outer Rib (Tip Rib) | L: 130 | W: 5 | H: 5 | Outer joint to canopy tip |
+| Component | Length (mm) | Width (mm) | Height (mm) | OD (mm) | ID (mm) | Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| Shaft | 150 | — | — | 10.5 | — | Multi-section telescopic tube |
+| Top Notch | 7 | — | — | 15 | — | Holds 6 main ribs |
+| Runner (Slider) | 25 | — | — | 16 | 11.5 | Slides along the shaft |
+| Stretcher | 120 | 2.5 | 2.5 | — | — | Overall length; simplified bar |
+| Upper Rib (Main Rib) | 65 | 4 | 5 | — | — | Top notch pin to folding joint |
+| Outer Rib (Tip Rib) | 130 | 5 | 5 | — | — | Outer joint to canopy tip |
 
 ## CAD Modeling & Simulation
 * **Software**: Fusion / SolidWorks / Onshape *(keep the one you use)*
