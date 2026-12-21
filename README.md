@@ -6,7 +6,7 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 ## Reference Photos
 <p align="center">
   <img src="A%20Folding%20Umbrella.JPG" width="45%" alt="Umbrella Exterior" />
-  <img src="Frame%20of%20the%20Umbrella.JPG" width="45%" alt="Bottom Frame Mechanism" />
+  <img src="IMG_6532.JPG" width="45%" alt="Bottom Frame Mechanism" />
 </p>
 
 ## Key Measurements
