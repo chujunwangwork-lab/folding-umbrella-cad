@@ -20,7 +20,9 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 ## CAD Modeling & Simulation
 * **Software**: Autodesk Fusion 360
 * **Workflow**: Modeled one complete rib-and-linkage sub-assembly first, verified the sliding motion with `Slider` and `Revolute` joints, then applied a 6-instance circular pattern around the central shaft.
-* **Files**: Universal 3D assembly export — [`folding umbrella frame.step`](./folding%20umbrella%20frame.step)
+* **Files**:
+  * Universal 3D assembly export — [`folding umbrella frame.step`](./folding%20umbrella%20frame.step) *(click the download icon on the top-right to download)*
+  * Interactive 3D web preview — [`folding umbrella frame.stl`](./folding%20umbrella%20frame.stl) *(rotate & zoom directly in GitHub)*
 
 ### Kinematic Motion Study
 ![Folding Umbrella Motion](./Frame%20Moving.gif)
