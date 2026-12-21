@@ -4,8 +4,10 @@
 This project performs non-destructive reverse engineering on a commercial 6-rib folding umbrella. Key dimensions are measured with a digital vernier caliper, followed by CAD modeling and kinematic open/close simulation of the linkage mechanism.
 
 ## Reference Photos
-![Umbrella Exterior](A%20Folding%20Umbrella.JPG)
-![Bottom Frame Mechanism](Frame%20of%20the%20Umbrella.JPG)
+<p align="center">
+  <img src="A%20Folding%20Umbrella.JPG" width="45%" alt="Umbrella Exterior" />
+  <img src="Frame%20of%20the%20Umbrella.JPG" width="45%" alt="Bottom Frame Mechanism" />
+</p>
 
 ## Key Measurements
 | Component | Length (mm) | Width (mm) | Height (mm) | OD (mm) | ID (mm) | Notes |
