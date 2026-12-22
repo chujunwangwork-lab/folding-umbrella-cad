@@ -31,6 +31,9 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
   <img src="Screenshot%202026-12-22%20at%2000.12.40.png" width="48%" alt="Full-Open CAD Frame" />
   <img src="Frame%20Moving.gif" width="48%" alt="Folding Umbrella Motion" />
 </p>
+<p align="center">
+  <em>Left: Full-open CAD frame (color-coded by component) &nbsp;|&nbsp; Right: Open/close linkage simulation</em>
+</p>
 
 ## Challenges & Solutions
 * **Challenge 1**: Linkage joints are riveted together and cannot be disassembled without damaging the umbrella.
@@ -38,8 +41,8 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 * **Challenge 2**: Minor measurement deviations (e.g., `19.96 mm`).
   * **Solution**: Treated as manufacturing tolerances and rounded to nominal design values (e.g., `20 mm`).
 
-## Next Steps
+## Project Milestones
 - [x] Complete caliper measurements for all critical dimensions
-- [x] Build 3D parts and assembly in CAD
+- [x] Build 3D parts and assembly in Fusion 360
 - [x] Verify open/close kinematics and run interference detection
-- [x] Add motion GIF/video
+- [x] Add motion GIF and interactive `.stl` web preview
