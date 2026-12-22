@@ -10,14 +10,14 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 </p>
 
 ## Key Measurements
-| Component | Length (mm) | Width (mm) | Height (mm) | OD (mm) | ID (mm) | Notes |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| Shaft | 150 | — | — | 10.5 | — | Multi-section telescopic tube |
-| Top Notch | 7 | — | — | 15 | — | Holds 6 main ribs |
-| Runner (Slider) | 25 | — | — | 16 | 11.5 | Slides along the shaft |
-| Stretcher | 120 | 2.5 | 2.5 | — | — | Overall length; simplified bar |
-| Upper Rib (Main Rib) | 65 | 4 | 5 | — | — | Top notch pin to folding joint |
-| Outer Rib (Tip Rib) | 130 | 5 | 5 | — | — | Outer joint to canopy tip |
+| Component | Color | Length (mm) | Width (mm) | Height (mm) | OD (mm) | ID (mm) | Notes |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| Shaft | 🔵 Blue | 150 | - | - | 10.5 | - | Multi-section telescopic tube |
+| Top Notch | 🟠 Orange | 7 | - | - | 15 | - | Holds 6 main ribs |
+| Runner (Slider) | 🟢 Green | 25 | - | - | 16 | 11.5 | Slides along the shaft |
+| Stretcher | 🔴 Red / 🟡 Yellow | 120 | 2.5 | 2.5 | - | - | Overall length; simplified bar |
+| Upper Rib (Main Rib) | 🟣 Purple | 65 | 4 | 5 | - | - | Top notch pin to folding joint |
+| Outer Rib (Tip Rib) | ⚪ Grey | 130 | 5 | 5 | - | - | Outer joint to canopy tip |
 
 ## CAD Modeling & Simulation
 * **Software**: Autodesk Fusion 360
