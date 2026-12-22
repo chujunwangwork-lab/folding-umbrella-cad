@@ -15,7 +15,7 @@ This project performs non-destructive reverse engineering on a commercial 6-rib 
 | Shaft | 🔵 Blue | 150 | - | - | 10.5 | - | Multi-section telescopic tube |
 | Top Notch | 🟠 Orange | 7 | - | - | 15 | - | Holds 6 main ribs |
 | Runner (Slider) | 🟢 Green | 25 | - | - | 16 | 11.5 | Slides along the shaft |
-| Stretcher | 🔴 Red / 🟡 Yellow | 120 | 2.5 | 2.5 | - | - | Overall length; simplified bar |
+| Stretcher | 🔴 Red / 🟡 Yellow | 120 | 2.5 / 1.5 | 2.5 / 1 | - | - | Overall length; simplified bar |
 | Upper Rib (Main Rib) | 🟣 Purple | 65 | 4 | 5 | - | - | Top notch pin to folding joint |
 | Outer Rib (Tip Rib) | ⚪ Grey | 130 | 5 | 5 | - | - | Outer joint to canopy tip |
 
